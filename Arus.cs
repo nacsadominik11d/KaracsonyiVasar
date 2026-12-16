@@ -18,7 +18,7 @@ namespace KaracsonyiVasar
 
         public Arus(string sor)
         {
-            string[] adatok = sor.Split(",");
+            string[] adatok = sor.Split(";");
             StandNev = adatok[0];
             Kategoria = adatok[1];
             BereltNapok = int.Parse(adatok[2]);
